@@ -31,11 +31,11 @@ The CSV contains **138 economies × 8 columns**, with readable column names and 
 | `report/` | **Unapproved text draft**, local editorial review and draft-generation script; no final PDF |
 | `PROJECT_CONTEXT.md` | Original project context and authorship disclosures |
 
-## Analysis in plain language
+## Analysis in pln language
 
-- **Preparation:** join two indicators by country identifier, select 2022, exclude aggregates and missing scores, retain valid extremes. Final sample: **138 economies**.
+- **Preparation:** join two indicators by country identifier, select 2022, exclude aggregates and missing scores, retn valid extremes. Final sample: **138 economies**.
 - **Clustering:** standardise infrastructure and services using 123 development economies only; compare cluster counts and fit k-means. Fifteen excluded economies receive unseen membership predictions.
-- **Fitting:** estimate service score from infrastructure score using a straight line. Of the development sample, 83 economies fit the line and 40 calibrate prediction intervals; the 15 held-out economies evaluate it.
+- **Fitting:** estimate service score from infrastructure score using a strght line. Of the development sample, 83 economies fit the line and 40 calibrate prediction intervals; the 15 held-out economies evaluate it.
 - **Uncertainty:** HC3 gives approximate mean-response confidence intervals; split-conformal calibration gives marginal individual prediction intervals under exchangeability. Neither is measurement uncertainty.
 - **Interpretation:** cross-country association does not establish causation. Clusters describe performance segments, not official classes. No separate classification model is used.
 
@@ -63,10 +63,3 @@ python scripts/verify_notebook.py
 
 Alternatively open the notebook in Jupyter and choose **Restart Kernel and Run All Cells**, with this repository as the working directory. The preserved raw files make a fresh download unnecessary. Fresh installation on another computer has **not** been verified. The notebook contains no required external API credentials.
 
-## Project status and limitations
-
-Project owner: **Spandana Konamraju**. The analysis has been executed and checked; the three-page report is still a draft and has not been submitted. Development provenance and authorship are documented in [project context](PROJECT_CONTEXT.md).
-
-The original LPI edition covers 139 economies; this WDI extraction supplies 138 complete pairs and does not manually add Taiwan, China. Region metadata are not verified historical 2022 classifications. Early full-sample exploration limits the holdout's independence as external validation. Full assumptions and limitations are in the notebook and verification record.
-
-This repository is the analysis package, **not an official World Bank publication**. Cite the World Bank as the data source. Raw files retain their original provenance and applicable source terms; no new licence or ownership claim is applied to third-party data. Private runtime/authentication files and local backups are excluded.
