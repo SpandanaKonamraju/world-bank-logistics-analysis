@@ -9,7 +9,7 @@ All links below were used in the project. Repository documentation is not a repl
 - Official CSV ZIP downloads: [infrastructure](https://api.worldbank.org/v2/en/indicator/LP.LPI.INFR.XQ?downloadformat=csv) and [services](https://api.worldbank.org/v2/en/indicator/LP.LPI.LOGS.XQ?downloadformat=csv). Preserved copies, metadata, retrieval dates and hashes are in `data/raw/`.
 - World Bank. [API basic call structures](https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures). This project downloaded complete ZIP tables; paginated API JSON retrieval was not used.
 
-## Methods
+## Methods used
 
 - scikit-learn developers (n.d.). [Clustering](https://scikit-learn.org/stable/modules/clustering.html): k-means and silhouette methodology.
 - statsmodels developers (n.d.). [OLSResults.get_robustcov_results](https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.OLSResults.get_robustcov_results.html): robust coefficient covariance, including HC3. This does not itself supply valid individual prediction intervals.
