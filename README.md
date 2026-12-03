@@ -2,6 +2,12 @@
 
 A reproducible country-level investigation of **logistics infrastructure and service quality**, using the **2023 Logistics Performance Index edition (survey/API year 2022)**. One row represents one economy. Both indicators are scores from **1 (low) to 5 (high)**.
 
+## Open the dataset
+
+**[View the cleaned data table](world-bank-logistics-data.csv)** · **[Understand the columns](DATA_DICTIONARY.md)**
+
+The CSV contains **138 economies × 8 columns**, with readable column names and one economy per row. It is an exact copy of the cleaned analysis table; raw downloads remain under `data/raw/`. For the source definitions and units, see the column guide and references.
+
 ## Start here
 
 1. Open [the executed notebook](Logistics_Performance.ipynb) to follow the code and saved outputs.
