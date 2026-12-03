@@ -57,9 +57,9 @@ python scripts/verify_notebook.py
 
 Alternatively open the notebook in Jupyter and choose **Restart Kernel and Run All Cells**, with this repository as the working directory. The preserved raw files make a fresh download unnecessary. Fresh installation on another computer has **not** been verified. The notebook contains no required external API credentials.
 
-## Scope, provenance and status
+## Project status and limitations
 
-This is an **AI-assisted learning and review project** for Spandana Konamraju. Genuine commits record the actual development stages; they do not establish independent student authorship. See [project context](PROJECT_CONTEXT.md). The analysis has been executed and checked; the three-page report is still a draft and has not been submitted.
+Project owner: **Spandana Konamraju**. The analysis has been executed and checked; the three-page report is still a draft and has not been submitted. Development provenance and authorship are documented in [project context](PROJECT_CONTEXT.md).
 
 The original LPI edition covers 139 economies; this WDI extraction supplies 138 complete pairs and does not manually add Taiwan, China. Region metadata are not verified historical 2022 classifications. Early full-sample exploration limits the holdout's independence as external validation. Full assumptions and limitations are in the notebook and verification record.
 
