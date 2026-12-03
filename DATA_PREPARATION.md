@@ -7,7 +7,7 @@
 
 Use 2022 columns only, corresponding to the 2023 edition. Country identifiers and year are join keys; identifiers and region labels are never clustering features. See `REFERENCES.md` for definitions and download links.
 
-## Executed record counts (each indicator)
+## Executed record counts (each indicator) shows
 
 | Step | Records |
 |---|---:|
