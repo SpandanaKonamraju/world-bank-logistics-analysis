@@ -42,14 +42,17 @@ OUT.mkdir(exist_ok=True); CLEAN.mkdir(exist_ok=True)
 SEED, YEAR, ALPHA = 42, '2022', 0.05
 FEATURES = ['infrastructure', 'services']
 PALETTE = ['#0072B2', '#D55E00', '#009E73', '#CC79A7', '#E69F00', '#56B4E9']
-plt.rcParams.update({'font.size':11, 'axes.labelsize':12, 'axes.titlesize':13, 'figure.figsize':(8,5), 'axes.spines.top':False, 'axes.spines.right':False, 'savefig.bbox':'tight'})
+plt.rcParams.update({'font.size':11, 'axes.labelsize':12, 'axes.titlesize':13, 'figure.figsize':(8,5), 'axes.spines.top':False, 'axes.spines.right':False, 'savefig.bbox':'tight', 'svg.hashsalt':'logistics-project'})
 versions = {p:importlib.metadata.version(p) for p in ['pandas','numpy','matplotlib','scipy','scikit-learn','statsmodels','nbformat','nbclient']}
 (OUT/'environment.json').write_text(json.dumps({'python':platform.python_version(), 'packages':versions},indent=2))
 print('Seed:', SEED, '| API year:', YEAR, '| LPI edition: 2023')
 display(pd.Series(versions, name='Installed version').to_frame())
 def savefig(fig, name):
+    assert len(fig.axes)==1, 'Each of the five figures must contain one plot.'
     fig.savefig(OUT/(name+'.png'), dpi=200)
-    fig.savefig(OUT/(name+'.svg'))
+    svg_path = OUT/(name+'.svg')
+    fig.savefig(svg_path, metadata={'Date':None})
+    svg_path.write_text(chr(10).join(line.rstrip() for line in svg_path.read_text().splitlines())+chr(10))
     plt.show()
     plt.close(fig)''')
 md('''## Data
@@ -151,7 +154,7 @@ ax.set(xlim=(0.8,5.1),xlabel='Logistics-service quality (score, 1–5)',title='W
 ax.text(0,-0.22,'Boxes: quartiles; line: median; triangle: mean; whiskers: 1.5×IQR; fliers retained.',transform=ax.transAxes,fontsize=9)
 savefig(fig,'02_regional_box')''')
 md('''### 5. Select k using training data only
-StandardScaler subtracts the training mean and divides by the training standard deviation so both components contribute on comparable scales. We examine k=2–6 and require every training group to contain at least ten countries. Among eligible choices we take the highest mean silhouette score; ties favour smaller k. This is a reproducible practical rule, not a rubric instruction or proof of natural country classes. The elbow plot adds context.''')
+StandardScaler subtracts the training mean and divides by the training standard deviation so both components contribute on comparable scales. We examine k=2–6 and require every training group to contain at least ten countries. Among eligible choices we take the highest mean silhouette score; ties favour smaller k. This is a reproducible practical rule, not a rubric instruction or proof of natural country classes. Only the silhouette plot is displayed to keep exactly five single-panel plots; inertia remains available in the selection table.''')
 code('''scaler = StandardScaler().fit(development[FEATURES])
 Z = scaler.transform(development[FEATURES])
 assert int(scaler.n_samples_seen_)==len(development)
@@ -169,10 +172,11 @@ chosen_k=int(eligible.sort_values(['silhouette','k'],ascending=[False,True]).ilo
 kmeans=models[chosen_k]
 selection.to_csv(OUT/'cluster_selection.csv',index=False)
 display(selection.round(4)); print('Selected k:',chosen_k)
-fig,axs=plt.subplots(1,2,figsize=(10,4))
-axs[0].plot(selection.k,selection.inertia,'o-',color=PALETTE[0]); axs[0].set(xlabel='Number of clusters k',ylabel='Within-cluster squared distance',title='Elbow: standardised training scores')
-axs[1].plot(selection.k,selection.silhouette,'o-',color=PALETTE[1]); axs[1].axvline(chosen_k,color='black',ls='--',label=f'Selected k={chosen_k}')
-axs[1].set(xlabel='Number of clusters k',ylabel='Mean silhouette score',title='Separation: training data only',ylim=(-0.05,1)); axs[1].legend()
+fig,ax=plt.subplots(figsize=(8,4.5))
+ax.plot(selection.k,selection.silhouette,'o-',color=PALETTE[0])
+ax.axvline(chosen_k,color='black',ls='--',label=f'Selected k={chosen_k}')
+ax.set(xlabel='Number of clusters k',ylabel='Mean silhouette score',title='Cluster selection: training data only',ylim=(-0.05,1),xticks=range(2,7))
+ax.legend()
 fig.tight_layout(); savefig(fig,'03_cluster_selection')''')
 md('''### 6. Centres and unseen memberships
 Group numbers are reordered by centre infrastructure score purely for readable labels; they are not external quality certifications. Inverse scaling returns centres to the original 1–5 score units. Stars identify centres, circles training countries and diamonds held-out countries. Five alphabetically selected holdout countries are labelled to avoid overcrowding; the complete 15-country table is saved. Cluster stability across random seeds is a sensitivity check, not independent validation.''')
@@ -214,7 +218,7 @@ display(Markdown(f'**Interpretation:** k={chosen_k} has training silhouette {sil
 md('''### 7. Fit a straight line and diagnose it
 OLS estimates service score = intercept + slope × infrastructure score on proper-training countries only. No log transformation is used. The slope is in service-score points per infrastructure-score point. The intercept is the fitted value at infrastructure=0, outside the permissible 1–5 range, so it is algebraic rather than a meaningful country profile.
 
-HC3 adjusts coefficient covariance for heteroscedasticity. Its mean-response intervals remain approximate and require an adequate mean model and sufficiently independent observations. It does **not** supply valid individual prediction intervals automatically. We separately inspect residuals, heteroscedasticity, influence and a quadratic specification check; diagnostic p-values do not prove assumptions.''')
+HC3 adjusts coefficient covariance for heteroscedasticity. Its mean-response intervals remain approximate and require an adequate mean model and sufficiently independent observations. It does **not** supply valid individual prediction intervals automatically. Numerical checks of residual normality, heteroscedasticity, influence and a quadratic specification are retained in tables; the separate diagnostic plots were removed to keep five figures. Diagnostic p-values do not prove assumptions, and the absence of a residual plot limits visual assessment of remaining structure.''')
 code('''def design(frame):
     return sm.add_constant(frame[['infrastructure']],has_constant='add')
 fit=sm.OLS(proper.services,design(proper)).fit()
@@ -245,11 +249,7 @@ diagnostics={'breusch_pagan_p':float(bp[1]),'quadratic_reset_HC3_p':float(reset.
 (OUT/'diagnostics.json').write_text(json.dumps(diagnostics,indent=2))
 display(coefficients.round(4)); display(metrics.round(4)); display(pd.Series(diagnostics).to_frame('Value')); display(influence_table.nlargest(5,'cooks_distance').round(4))
 print('All valid observations retained in the reported main fit.')
-fig,axs=plt.subplots(1,3,figsize=(12,3.7))
-axs[0].scatter(pred_train,fit.resid,s=25,color=PALETTE[0]); axs[0].axhline(0,color='black',ls='--'); axs[0].set(xlabel='Fitted service score',ylabel='Residual (score points)',title='Residual pattern')
-sm.qqplot(fit.resid,line='s',ax=axs[1],markerfacecolor=PALETTE[0],markeredgecolor=PALETTE[0]); axs[1].set_title('Residual Q–Q plot')
-axs[2].stem(np.arange(len(cooks)),cooks); axs[2].axhline(4/len(proper),color=PALETTE[1],ls='--'); axs[2].set(xlabel='Training row',ylabel="Cook's distance",title='Influence: flags are retained')
-fig.tight_layout(); savefig(fig,'05_regression_diagnostics')''')
+# Numerical diagnostics above are retained; no separate diagnostic figure is produced.''')
 md('''### 8. Predictions and two different uncertainties
 **Mean-response 95% CI:** HC3 covariance and a t critical value describe uncertainty in the fitted average service score at x, conditional on the linear model.
 
@@ -301,7 +301,7 @@ ax.scatter(shown.infrastructure,shown.observed_services,marker='x',s=70,color='b
 for j,r in enumerate(shown.itertuples()): ax.annotate(r.iso3,(r.infrastructure,r.predicted_services),xytext=(5,8+(j%2)*10),textcoords='offset points',fontsize=9)
 ax.set(xlabel='Infrastructure quality (score, 1–5)',ylabel='Logistics-service quality (score points)',title='Straight-line fit and held-out predictions: LPI 2023 edition')
 ax.legend(fontsize=8,loc='upper left',bbox_to_anchor=(1.01,1))
-savefig(fig,'06_regression_uncertainty')''')
+savefig(fig,'05_regression_uncertainty')''')
 md('''## Checks
 ### 9. Recalculate results and record verification
 Assertions below check disjoint splits, train-only scaling, original-unit centres, least-squares coefficients through NumPy, calibration rank, mean confidence intervals through matrix algebra, prediction intervals and source hashes. The notebook must also be executed in a new kernel and visually inspected. Passing numerical checks does not certify statistical assumptions.''')
@@ -334,7 +334,7 @@ np.testing.assert_allclose(reference.individual_PI95_upper-reference.predicted_s
 assert np.isclose(q,sorted(calibration_errors)[rank-1])
 checks['intervals_recalculated']=True
 checks['raw_hashes_unchanged']=all(hashlib.sha256((ROOT/i['archive']).read_bytes()).hexdigest()==i['sha256'] for i in manifest)
-checks['six_figures_exist']=len(list(OUT.glob('0[1-6]_*.png')))==6
+checks['five_figures_exist']=len(list(OUT.glob('0[1-5]_*.png')))==5
 assert all(checks.values()),checks
 (OUT/'verification.json').write_text(json.dumps(checks,indent=2))
 results={'n':len(data),'development_n':len(development),'proper_n':len(proper),'calibration_n':len(calibration),'holdout_n':len(holdout),'k':chosen_k,'silhouette':float(silhouette_score(Z,kmeans.labels_)),'seed_stability_min_ARI':float(min(stability)),'intercept':float(fit.params['const']),'slope':float(fit.params['infrastructure']),'PI_half_width':q,'holdout_PI_covered':int(reg_predictions.inside_PI.sum()),'holdout_extrapolations':int(reg_predictions.outside_training_x_range.sum()),'checks':checks}
@@ -349,9 +349,9 @@ Limitations: survey-based scores, rounded/bounded values, shared perceptions, cr
 display(Markdown(conclusion))
 _ = (OUT/'analysis_findings.md').write_text(conclusion)''')
 md('''## Next steps
-Review the original score definitions, cleaning audit, diagnostic plots, complete prediction tables and modelling assumptions before writing the PDF. The following are **official requirements from the supplied brief**: k-means, straight-line fitting, unseen membership predictions, regression predictions with uncertainties, the required plot families and a three-page PDF with name/student number. HC3, conformal calibration, influence diagnostics and the exact split sizes are **practical methodological choices**, not separately named rubric instructions. No classification model is added.
+Review the original score definitions, cleaning audit, numerical diagnostics, complete prediction tables and modelling assumptions before writing the PDF. The following are **official requirements from the supplied brief**: k-means, straight-line fitting, unseen membership predictions, regression predictions with uncertainties, the required plot families and a three-page PDF with name/student number. HC3, conformal calibration, influence diagnostics and the exact split sizes are **practical methodological choices**, not separately named rubric instructions. No classification model is added.
 
-The 34-mark rubric consists of relational 2, categorical 2, statistical 2, analysis 5, spelling/grammar 2, clustering 6, fitting 5, clustering prediction 4, fitting prediction 3, submission 3. Graphs 1–2 support category/statistical criteria; graph 3 supports k selection; graph 4 and its tables support clustering and unseen memberships; graph 6 and its tables support fitting and prediction uncertainty. Graph 5 supplies diagnostic evidence. Report prose, final-size readability and the three-page submission criterion remain unverified until the PDF stage. No grade is promised.
+The 34-mark rubric consists of relational 2, categorical 2, statistical 2, analysis 5, spelling/grammar 2, clustering 6, fitting 5, clustering prediction 4, fitting prediction 3, submission 3. Graphs 1–2 support category/statistical criteria; graph 3 supports k selection; graph 4 and its tables support clustering and unseen memberships; graph 5 and its tables support fitting and prediction uncertainty. Numerical diagnostics remain available in tables; there is no separate diagnostic figure. Report prose, final-size readability and the three-page submission criterion remain unverified until the PDF stage. No grade is promised.
 
 This notebook was created with AI assistance. Git commits record actual package development by the assistant, not independent student development. The observed Canvas AI restriction and the user's disagreement remain documented in README.md.''')
 nb=nbf.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3 (ipykernel)','language':'python','name':'python3'},'language_info':{'name':'python'}})
