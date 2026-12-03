@@ -1,0 +1,80 @@
+country,iso3,infrastructure,region,income_group,services,_merge
+Aruba,ABW,,Latin America & Caribbean,High income,,both
+Andorra,AND,,Europe & Central Asia,High income,,both
+American Samoa,ASM,,East Asia & Pacific,High income,,both
+Azerbaijan,AZE,,Europe & Central Asia,Upper middle income,,both
+Burundi,BDI,,Sub-Saharan Africa,Low income,,both
+Belize,BLZ,,Latin America & Caribbean,Upper middle income,,both
+Bermuda,BMU,,North America,High income,,both
+Barbados,BRB,,Latin America & Caribbean,High income,,both
+Brunei Darussalam,BRN,,East Asia & Pacific,High income,,both
+Channel Islands,CHI,,Europe & Central Asia,High income,,both
+Cote d'Ivoire,CIV,,Sub-Saharan Africa,Lower middle income,,both
+Comoros,COM,,Sub-Saharan Africa,Lower middle income,,both
+Cabo Verde,CPV,,Sub-Saharan Africa,Upper middle income,,both
+Curacao,CUW,,Latin America & Caribbean,High income,,both
+Cayman Islands,CYM,,Latin America & Caribbean,High income,,both
+Dominica,DMA,,Latin America & Caribbean,Upper middle income,,both
+Ecuador,ECU,,Latin America & Caribbean,Upper middle income,,both
+Eritrea,ERI,,Sub-Saharan Africa,Low income,,both
+Ethiopia,ETH,,Sub-Saharan Africa,Low income,,both
+Faroe Islands,FRO,,Europe & Central Asia,High income,,both
+"Micronesia, Fed. Sts.",FSM,,East Asia & Pacific,Upper middle income,,both
+Gibraltar,GIB,,Europe & Central Asia,High income,,both
+Equatorial Guinea,GNQ,,Sub-Saharan Africa,Upper middle income,,both
+Greenland,GRL,,Europe & Central Asia,High income,,both
+Guam,GUM,,East Asia & Pacific,High income,,both
+Isle of Man,IMN,,Europe & Central Asia,High income,,both
+Jordan,JOR,,Middle East & North Africa,Upper middle income,,both
+Kenya,KEN,,Sub-Saharan Africa,Lower middle income,,both
+Kiribati,KIR,,East Asia & Pacific,Lower middle income,,both
+St. Kitts and Nevis,KNA,,Latin America & Caribbean,High income,,both
+Lebanon,LBN,,Middle East & North Africa,Lower middle income,,both
+St. Lucia,LCA,,Latin America & Caribbean,Upper middle income,,both
+Liechtenstein,LIE,,Europe & Central Asia,High income,,both
+Lesotho,LSO,,Sub-Saharan Africa,Lower middle income,,both
+"Macao SAR, China",MAC,,East Asia & Pacific,High income,,both
+St. Martin (French part),MAF,,Latin America & Caribbean,High income,,both
+Morocco,MAR,,Middle East & North Africa,Lower middle income,,both
+Monaco,MCO,,Europe & Central Asia,High income,,both
+Maldives,MDV,,South Asia,Upper middle income,,both
+Marshall Islands,MHL,,East Asia & Pacific,Upper middle income,,both
+Myanmar,MMR,,East Asia & Pacific,Lower middle income,,both
+Northern Mariana Islands,MNP,,East Asia & Pacific,High income,,both
+Mozambique,MOZ,,Sub-Saharan Africa,Low income,,both
+Malawi,MWI,,Sub-Saharan Africa,Low income,,both
+New Caledonia,NCL,,East Asia & Pacific,High income,,both
+Niger,NER,,Sub-Saharan Africa,Low income,,both
+Nepal,NPL,,South Asia,Lower middle income,,both
+Naoero,NRU,,East Asia & Pacific,High income,,both
+Pakistan,PAK,,Middle East & North Africa,Lower middle income,,both
+Palau,PLW,,East Asia & Pacific,High income,,both
+Puerto Rico (US),PRI,,Latin America & Caribbean,High income,,both
+"Korea, Dem. People's Rep.",PRK,,East Asia & Pacific,Low income,,both
+West Bank and Gaza,PSE,,Middle East & North Africa,Lower middle income,,both
+French Polynesia,PYF,,East Asia & Pacific,High income,,both
+Senegal,SEN,,Sub-Saharan Africa,Lower middle income,,both
+Sierra Leone,SLE,,Sub-Saharan Africa,Low income,,both
+San Marino,SMR,,Europe & Central Asia,High income,,both
+South Sudan,SSD,,Sub-Saharan Africa,Low income,,both
+Sao Tome and Principe,STP,,Sub-Saharan Africa,Lower middle income,,both
+Suriname,SUR,,Latin America & Caribbean,Upper middle income,,both
+Eswatini,SWZ,,Sub-Saharan Africa,Lower middle income,,both
+Sint Maarten (Dutch part),SXM,,Latin America & Caribbean,High income,,both
+Seychelles,SYC,,Sub-Saharan Africa,High income,,both
+Turks and Caicos Islands,TCA,,Latin America & Caribbean,High income,,both
+Chad,TCD,,Sub-Saharan Africa,Low income,,both
+Turkmenistan,TKM,,Europe & Central Asia,Upper middle income,,both
+Timor-Leste,TLS,,East Asia & Pacific,Lower middle income,,both
+Tonga,TON,,East Asia & Pacific,Upper middle income,,both
+Tunisia,TUN,,Middle East & North Africa,Lower middle income,,both
+Tuvalu,TUV,,East Asia & Pacific,Upper middle income,,both
+Tanzania,TZA,,Sub-Saharan Africa,Lower middle income,,both
+Uganda,UGA,,Sub-Saharan Africa,Low income,,both
+St. Vincent and the Grenadines,VCT,,Latin America & Caribbean,Upper middle income,,both
+British Virgin Islands,VGB,,Latin America & Caribbean,High income,,both
+Virgin Islands (U.S.),VIR,,Latin America & Caribbean,High income,,both
+Vanuatu,VUT,,East Asia & Pacific,Lower middle income,,both
+Samoa,WSM,,East Asia & Pacific,Upper middle income,,both
+Kosovo,XKX,,Europe & Central Asia,Upper middle income,,both
+Zambia,ZMB,,Sub-Saharan Africa,Lower middle income,,both

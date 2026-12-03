@@ -1,0 +1,16 @@
+country,iso3,infrastructure,region,income_group,services,api_year,lpi_edition
+Bangladesh,BGD,2.3,South Asia,Lower middle income,2.7,2022,2023
+China,CHN,4.0,East Asia & Pacific,Upper middle income,3.8,2022,2023
+Costa Rica,CRI,2.7,Latin America & Caribbean,High income,2.9,2022,2023
+France,FRA,3.8,Europe & Central Asia,High income,3.8,2022,2023
+Ireland,IRL,3.5,Europe & Central Asia,High income,3.6,2022,2023
+"Iran, Islamic Rep.",IRN,2.4,Middle East & North Africa,Upper middle income,2.1,2022,2023
+Iceland,ISL,3.6,Europe & Central Asia,High income,3.5,2022,2023
+Israel,ISR,3.7,Middle East & North Africa,High income,3.8,2022,2023
+Kyrgyz Republic,KGZ,2.4,Europe & Central Asia,Lower middle income,2.2,2022,2023
+Kuwait,KWT,3.6,Middle East & North Africa,High income,2.9,2022,2023
+Madagascar,MDG,1.8,Sub-Saharan Africa,Low income,2.2,2022,2023
+Malta,MLT,3.7,Middle East & North Africa,High income,3.4,2022,2023
+Papua New Guinea,PNG,2.4,East Asia & Pacific,Lower middle income,2.7,2022,2023
+Paraguay,PRY,2.5,Latin America & Caribbean,Upper middle income,2.6,2022,2023
+El Salvador,SLV,2.2,Latin America & Caribbean,Upper middle income,2.7,2022,2023

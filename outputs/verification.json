@@ -1,0 +1,13 @@
+{
+  "disjoint_holdout": true,
+  "proper_calibration_disjoint": true,
+  "complete_sample_accounted": true,
+  "scaler_training_only": true,
+  "centres_recalculated": true,
+  "coefficients_recalculated": true,
+  "holdout_metrics_recalculated": true,
+  "unseen_memberships_recalculated": true,
+  "intervals_recalculated": true,
+  "raw_hashes_unchanged": true,
+  "six_figures_exist": true
+}

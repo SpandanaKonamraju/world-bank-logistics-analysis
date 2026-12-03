@@ -1,0 +1,8 @@
+{
+  "breusch_pagan_p": 0.005859784791834753,
+  "quadratic_reset_HC3_p": 0.15430814431040116,
+  "influence_flags": 4,
+  "original_slope": 0.83995787581487,
+  "slope_excluding_influence_flags_sensitivity_only": 0.8714607335961966,
+  "shapiro_residual_p": 0.04159611362962996
+}

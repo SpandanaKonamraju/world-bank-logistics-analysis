@@ -1,0 +1,3 @@
+indicator,raw_rows,aggregate_rows,unclassified_rows,country_rows,missing_country_values,available_country_values,duplicate_country_years,invalid_values,unmatched_metadata
+infrastructure,266,48,1,217,79,138,0,0,1
+services,266,48,1,217,79,138,0,0,1

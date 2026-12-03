@@ -1,0 +1,28 @@
+{
+  "n": 138,
+  "development_n": 123,
+  "proper_n": 83,
+  "calibration_n": 40,
+  "holdout_n": 15,
+  "k": 2,
+  "silhouette": 0.6297721375458527,
+  "seed_stability_min_ARI": 1.0,
+  "intercept": 0.5690863708227756,
+  "slope": 0.83995787581487,
+  "PI_half_width": 0.536972635522925,
+  "holdout_PI_covered": 14,
+  "holdout_extrapolations": 0,
+  "checks": {
+    "disjoint_holdout": true,
+    "proper_calibration_disjoint": true,
+    "complete_sample_accounted": true,
+    "scaler_training_only": true,
+    "centres_recalculated": true,
+    "coefficients_recalculated": true,
+    "holdout_metrics_recalculated": true,
+    "unseen_memberships_recalculated": true,
+    "intervals_recalculated": true,
+    "raw_hashes_unchanged": true,
+    "six_figures_exist": true
+  }
+}

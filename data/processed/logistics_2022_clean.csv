@@ -1,0 +1,139 @@
+country,iso3,infrastructure,region,income_group,services,api_year,lpi_edition
+Afghanistan,AFG,1.7,Middle East & North Africa,Low income,2.0,2022,2023
+Angola,AGO,2.1,Sub-Saharan Africa,Lower middle income,2.3,2022,2023
+Albania,ALB,2.7,Europe & Central Asia,Upper middle income,2.3,2022,2023
+United Arab Emirates,ARE,4.1,Middle East & North Africa,High income,4.0,2022,2023
+Argentina,ARG,2.8,Latin America & Caribbean,Upper middle income,2.7,2022,2023
+Armenia,ARM,2.6,Europe & Central Asia,Upper middle income,2.6,2022,2023
+Antigua and Barbuda,ATG,2.7,Latin America & Caribbean,High income,2.9,2022,2023
+Australia,AUS,4.1,East Asia & Pacific,High income,3.9,2022,2023
+Austria,AUT,3.9,Europe & Central Asia,High income,4.0,2022,2023
+Belgium,BEL,4.1,Europe & Central Asia,High income,4.2,2022,2023
+Benin,BEN,2.5,Sub-Saharan Africa,Lower middle income,3.0,2022,2023
+Burkina Faso,BFA,2.3,Sub-Saharan Africa,Low income,2.4,2022,2023
+Bangladesh,BGD,2.3,South Asia,Lower middle income,2.7,2022,2023
+Bulgaria,BGR,3.1,Europe & Central Asia,High income,3.3,2022,2023
+Bahrain,BHR,3.6,Middle East & North Africa,High income,3.3,2022,2023
+"Bahamas, The",BHS,2.5,Latin America & Caribbean,High income,2.5,2022,2023
+Bosnia and Herzegovina,BIH,2.6,Europe & Central Asia,Upper middle income,2.9,2022,2023
+Belarus,BLR,2.7,Europe & Central Asia,Upper middle income,2.6,2022,2023
+Bolivia,BOL,2.4,Latin America & Caribbean,Lower middle income,2.4,2022,2023
+Brazil,BRA,3.2,Latin America & Caribbean,Upper middle income,3.3,2022,2023
+Bhutan,BTN,2.2,South Asia,Lower middle income,2.6,2022,2023
+Botswana,BWA,3.1,Sub-Saharan Africa,Upper middle income,3.4,2022,2023
+Central African Republic,CAF,2.6,Sub-Saharan Africa,Low income,2.9,2022,2023
+Canada,CAN,4.3,North America,High income,4.2,2022,2023
+Switzerland,CHE,4.4,Europe & Central Asia,High income,4.3,2022,2023
+Chile,CHL,2.8,Latin America & Caribbean,High income,3.1,2022,2023
+China,CHN,4.0,East Asia & Pacific,Upper middle income,3.8,2022,2023
+Cameroon,CMR,2.1,Sub-Saharan Africa,Lower middle income,2.1,2022,2023
+"Congo, Dem. Rep.",COD,2.3,Sub-Saharan Africa,Low income,2.4,2022,2023
+"Congo, Rep.",COG,2.1,Sub-Saharan Africa,Lower middle income,2.9,2022,2023
+Colombia,COL,2.9,Latin America & Caribbean,Upper middle income,3.1,2022,2023
+Costa Rica,CRI,2.7,Latin America & Caribbean,High income,2.9,2022,2023
+Cuba,CUB,2.2,Latin America & Caribbean,Upper middle income,2.2,2022,2023
+Cyprus,CYP,2.8,Europe & Central Asia,High income,3.2,2022,2023
+Czechia,CZE,3.0,Europe & Central Asia,High income,3.6,2022,2023
+Germany,DEU,4.3,Europe & Central Asia,High income,4.2,2022,2023
+Djibouti,DJI,2.3,Middle East & North Africa,Lower middle income,2.8,2022,2023
+Denmark,DNK,4.1,Europe & Central Asia,High income,4.1,2022,2023
+Dominican Republic,DOM,2.7,Latin America & Caribbean,Upper middle income,2.6,2022,2023
+Algeria,DZA,2.1,Middle East & North Africa,Upper middle income,2.2,2022,2023
+"Egypt, Arab Rep.",EGY,3.0,Middle East & North Africa,Lower middle income,2.9,2022,2023
+Spain,ESP,3.8,Europe & Central Asia,High income,3.9,2022,2023
+Estonia,EST,3.5,Europe & Central Asia,High income,3.7,2022,2023
+Finland,FIN,4.2,Europe & Central Asia,High income,4.2,2022,2023
+Fiji,FJI,2.2,East Asia & Pacific,Upper middle income,2.3,2022,2023
+France,FRA,3.8,Europe & Central Asia,High income,3.8,2022,2023
+Gabon,GAB,2.2,Sub-Saharan Africa,Upper middle income,2.0,2022,2023
+United Kingdom,GBR,3.7,Europe & Central Asia,High income,3.7,2022,2023
+Georgia,GEO,2.3,Europe & Central Asia,Upper middle income,2.6,2022,2023
+Ghana,GHA,2.4,Sub-Saharan Africa,Lower middle income,2.5,2022,2023
+Guinea,GIN,2.4,Sub-Saharan Africa,Lower middle income,2.7,2022,2023
+"Gambia, The",GMB,2.3,Sub-Saharan Africa,Low income,2.3,2022,2023
+Guinea-Bissau,GNB,2.4,Sub-Saharan Africa,Low income,2.9,2022,2023
+Greece,GRC,3.7,Europe & Central Asia,High income,3.8,2022,2023
+Grenada,GRD,2.5,Latin America & Caribbean,Upper middle income,2.2,2022,2023
+Guatemala,GTM,2.4,Latin America & Caribbean,Upper middle income,2.7,2022,2023
+Guyana,GUY,2.4,Latin America & Caribbean,High income,2.6,2022,2023
+"Hong Kong SAR, China",HKG,4.0,East Asia & Pacific,High income,4.0,2022,2023
+Honduras,HND,2.7,Latin America & Caribbean,Lower middle income,2.7,2022,2023
+Croatia,HRV,3.0,Europe & Central Asia,High income,3.4,2022,2023
+Haiti,HTI,1.8,Latin America & Caribbean,Lower middle income,2.0,2022,2023
+Hungary,HUN,3.1,Europe & Central Asia,High income,3.1,2022,2023
+Indonesia,IDN,2.9,East Asia & Pacific,Upper middle income,2.9,2022,2023
+India,IND,3.2,South Asia,Lower middle income,3.5,2022,2023
+Ireland,IRL,3.5,Europe & Central Asia,High income,3.6,2022,2023
+"Iran, Islamic Rep.",IRN,2.4,Middle East & North Africa,Upper middle income,2.1,2022,2023
+Iraq,IRQ,2.2,Middle East & North Africa,Upper middle income,2.2,2022,2023
+Iceland,ISL,3.6,Europe & Central Asia,High income,3.5,2022,2023
+Israel,ISR,3.7,Middle East & North Africa,High income,3.8,2022,2023
+Italy,ITA,3.8,Europe & Central Asia,High income,3.8,2022,2023
+Jamaica,JAM,2.4,Latin America & Caribbean,Upper middle income,2.5,2022,2023
+Japan,JPN,4.2,East Asia & Pacific,High income,4.1,2022,2023
+Kazakhstan,KAZ,2.5,Europe & Central Asia,Upper middle income,2.7,2022,2023
+Kyrgyz Republic,KGZ,2.4,Europe & Central Asia,Lower middle income,2.2,2022,2023
+Cambodia,KHM,2.1,East Asia & Pacific,Lower middle income,2.4,2022,2023
+"Korea, Rep.",KOR,4.1,East Asia & Pacific,High income,3.8,2022,2023
+Kuwait,KWT,3.6,Middle East & North Africa,High income,2.9,2022,2023
+Lao PDR,LAO,2.3,East Asia & Pacific,Lower middle income,2.4,2022,2023
+Liberia,LBR,2.4,Sub-Saharan Africa,Low income,2.4,2022,2023
+Libya,LBY,1.7,Middle East & North Africa,Upper middle income,1.9,2022,2023
+Sri Lanka,LKA,2.4,South Asia,Upper middle income,2.7,2022,2023
+Lithuania,LTU,3.5,Europe & Central Asia,High income,3.6,2022,2023
+Luxembourg,LUX,3.6,Europe & Central Asia,High income,3.9,2022,2023
+Latvia,LVA,3.3,Europe & Central Asia,High income,3.7,2022,2023
+Moldova,MDA,1.9,Europe & Central Asia,Upper middle income,2.8,2022,2023
+Madagascar,MDG,1.8,Sub-Saharan Africa,Low income,2.2,2022,2023
+Mexico,MEX,2.8,Latin America & Caribbean,Upper middle income,3.0,2022,2023
+North Macedonia,MKD,3.0,Europe & Central Asia,Upper middle income,3.2,2022,2023
+Mali,MLI,2.0,Sub-Saharan Africa,Low income,2.5,2022,2023
+Malta,MLT,3.7,Middle East & North Africa,High income,3.4,2022,2023
+Montenegro,MNE,2.5,Europe & Central Asia,Upper middle income,2.8,2022,2023
+Mongolia,MNG,2.3,East Asia & Pacific,Upper middle income,2.3,2022,2023
+Mauritania,MRT,2.0,Sub-Saharan Africa,Lower middle income,2.5,2022,2023
+Mauritius,MUS,2.5,Sub-Saharan Africa,Upper middle income,2.5,2022,2023
+Malaysia,MYS,3.6,East Asia & Pacific,Upper middle income,3.7,2022,2023
+Namibia,NAM,2.8,Sub-Saharan Africa,Lower middle income,2.9,2022,2023
+Nigeria,NGA,2.4,Sub-Saharan Africa,Lower middle income,2.3,2022,2023
+Nicaragua,NIC,1.9,Latin America & Caribbean,Lower middle income,2.8,2022,2023
+Netherlands,NLD,4.2,Europe & Central Asia,High income,4.2,2022,2023
+Norway,NOR,3.9,Europe & Central Asia,High income,3.8,2022,2023
+New Zealand,NZL,3.8,East Asia & Pacific,High income,3.7,2022,2023
+Oman,OMN,3.2,Middle East & North Africa,High income,3.2,2022,2023
+Panama,PAN,3.3,Latin America & Caribbean,High income,3.0,2022,2023
+Peru,PER,2.5,Latin America & Caribbean,Upper middle income,2.7,2022,2023
+Philippines,PHL,3.2,East Asia & Pacific,Upper middle income,3.3,2022,2023
+Papua New Guinea,PNG,2.4,East Asia & Pacific,Lower middle income,2.7,2022,2023
+Poland,POL,3.5,Europe & Central Asia,High income,3.6,2022,2023
+Portugal,PRT,3.6,Europe & Central Asia,High income,3.6,2022,2023
+Paraguay,PRY,2.5,Latin America & Caribbean,Upper middle income,2.6,2022,2023
+Qatar,QAT,3.8,Middle East & North Africa,High income,3.9,2022,2023
+Romania,ROU,2.9,Europe & Central Asia,High income,3.3,2022,2023
+Russian Federation,RUS,2.7,Europe & Central Asia,High income,2.6,2022,2023
+Rwanda,RWA,2.9,Sub-Saharan Africa,Low income,3.0,2022,2023
+Saudi Arabia,SAU,3.6,Middle East & North Africa,High income,3.3,2022,2023
+Sudan,SDN,2.3,Sub-Saharan Africa,Low income,2.4,2022,2023
+Singapore,SGP,4.6,East Asia & Pacific,High income,4.4,2022,2023
+Solomon Islands,SLB,2.6,East Asia & Pacific,Lower middle income,2.9,2022,2023
+El Salvador,SLV,2.2,Latin America & Caribbean,Upper middle income,2.7,2022,2023
+"Somalia, Fed. Rep.",SOM,1.9,Sub-Saharan Africa,Low income,1.8,2022,2023
+Serbia,SRB,2.4,Europe & Central Asia,Upper middle income,2.7,2022,2023
+Slovak Republic,SVK,3.3,Europe & Central Asia,High income,3.4,2022,2023
+Slovenia,SVN,3.6,Europe & Central Asia,High income,3.3,2022,2023
+Sweden,SWE,4.2,Europe & Central Asia,High income,4.2,2022,2023
+Syrian Arab Republic,SYR,2.2,Middle East & North Africa,Low income,2.2,2022,2023
+Togo,TGO,2.3,Sub-Saharan Africa,Lower middle income,2.4,2022,2023
+Thailand,THA,3.7,East Asia & Pacific,Upper middle income,3.5,2022,2023
+Tajikistan,TJK,2.5,Europe & Central Asia,Lower middle income,2.8,2022,2023
+Trinidad and Tobago,TTO,2.4,Latin America & Caribbean,High income,2.4,2022,2023
+Turkiye,TUR,3.4,Europe & Central Asia,Upper middle income,3.5,2022,2023
+Ukraine,UKR,2.4,Europe & Central Asia,Upper middle income,2.6,2022,2023
+Uruguay,URY,2.7,Latin America & Caribbean,High income,3.1,2022,2023
+United States,USA,3.9,North America,High income,3.9,2022,2023
+Uzbekistan,UZB,2.4,Europe & Central Asia,Lower middle income,2.6,2022,2023
+"Venezuela, RB",VEN,2.4,Latin America & Caribbean,Lower middle income,2.5,2022,2023
+Viet Nam,VNM,3.2,East Asia & Pacific,Upper middle income,3.2,2022,2023
+"Yemen, Rep.",YEM,1.9,Middle East & North Africa,Low income,2.6,2022,2023
+South Africa,ZAF,3.6,Sub-Saharan Africa,Upper middle income,3.8,2022,2023
+Zimbabwe,ZWE,2.4,Sub-Saharan Africa,Lower middle income,2.3,2022,2023
