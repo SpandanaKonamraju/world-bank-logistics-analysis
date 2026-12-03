@@ -28,4 +28,4 @@ Breusch-Pagan indicates heteroscedasticity; HC3 mean confidence intervals and se
 All five embedded plots were inspected in Chrome: regional bar, regional box, silhouette, clusters/held-out points, and regression/uncertainty. Required labels and legends were visible. Final PDF-size readability and three-page compliance await the PDF stage. A direct PNG endpoint returned a Jupyter origin-check error; no protection was disabled, and figures were reviewed in the notebook instead.
 
 ## Git
-Local history records assistant-authored setup and implementation stages. No remote push or GitHub submission. It does not establish independent student work. Consult git log for actual commits.
+Local history records assistant-authored setup and implementation stages. Remote publication is recorded by the configured Git remote and actual GitHub commit history. No university submission is performed. It does not establish independent student work. Consult git log for actual commits.
