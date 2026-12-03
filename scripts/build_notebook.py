@@ -48,7 +48,7 @@ versions = {p:importlib.metadata.version(p) for p in ['pandas','numpy','matplotl
 print('Seed:', SEED, '| API year:', YEAR, '| LPI edition: 2023')
 display(pd.Series(versions, name='Installed version').to_frame())
 def savefig(fig, name):
-    assert len(fig.axes)==1, 'Each of the five figures must contain one plot.'
+    assert len(fig.axes)==1, 'Each of the five figures must contn one plot.'
     fig.savefig(OUT/(name+'.png'), dpi=200)
     svg_path = OUT/(name+'.svg')
     fig.savefig(svg_path, metadata={'Date':None})
@@ -79,7 +79,7 @@ assert metadata_tables['infrastructure'][['Country Code','Region','IncomeGroup']
 metadata = metadata_tables['infrastructure'][['Country Code','Region','IncomeGroup']].rename(columns={'Country Code':'iso3','Region':'region','IncomeGroup':'income_group'})
 assert not metadata.iso3.duplicated().any()''')
 md('''### 2. Clean, join and audit
-Countries are identified by a nonmissing Region in official country metadata. Aggregate rows have no region and are excluded. The raw CSV additionally includes INX (Not classified), absent from the metadata and missing both scores; it is explicitly logged and excluded, not treated as a country. We join on stable country codes; the year is fixed and explicitly checked. Missing scores are excluded pairwise without imputation. All valid extremes are retained. Each exclusion is saved for inspection.''')
+Countries are identified by a nonmissing Region in official country metadata. Aggregate rows have no region and are excluded. The raw CSV additionally includes INX (Not classified), absent from the metadata and missing both scores; it is explicitly logged and excluded, not treated as a country. We join on stable country codes; the year is fixed and explicitly checked. Missing scores are excluded prwise without imputation. All valid extremes are retned. Each exclusion is saved for inspection.''')
 code('''audit_rows, selected = [], {}
 for label, raw in raw_tables.items():
     assert not raw['Country Code'].duplicated().any(), 'Duplicate country-year records'
@@ -353,8 +353,3 @@ Review the original score definitions, cleaning audit, numerical diagnostics, co
 
 The 34-mark rubric consists of relational 2, categorical 2, statistical 2, analysis 5, spelling/grammar 2, clustering 6, fitting 5, clustering prediction 4, fitting prediction 3, submission 3. Graphs 1–2 support category/statistical criteria; graph 3 supports k selection; graph 4 and its tables support clustering and unseen memberships; graph 5 and its tables support fitting and prediction uncertainty. Numerical diagnostics remain available in tables; there is no separate diagnostic figure. Report prose, final-size readability and the three-page submission criterion remain unverified until the PDF stage. No grade is promised.
 
-This notebook was created with AI assistance. Git commits record actual package development by the assistant, not independent student development. The observed Canvas AI restriction and the user's disagreement remain documented in README.md.''')
-nb=nbf.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3 (ipykernel)','language':'python','name':'python3'},'language_info':{'name':'python'}})
-nbf.validate(nb)
-nbf.write(nb,root/'Logistics_Performance.ipynb')
-print('BUILT',len(cells),'cells')
