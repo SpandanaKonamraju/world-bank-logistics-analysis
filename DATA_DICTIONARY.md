@@ -13,7 +13,7 @@ Open [world-bank-logistics-data.csv](world-bank-logistics-data.csv) for the comp
 | `api_year` | Selected WDI observation year | 2022 |
 | `lpi_edition` | Publication edition of the LPI | 2023 |
 
-## Reading and using the table
+## Reading and using the table data
 
 Higher scores indicate stronger perceived performance. Scores are not percentages, delivery times or physical measurements. The two score columns are used for k-means; infrastructure is x and services is y for regression. Category labels and identifiers are excluded from distance calculations.
 
